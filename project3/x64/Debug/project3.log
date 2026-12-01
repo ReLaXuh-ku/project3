@@ -1,0 +1,40 @@
+﻿  Barracks.cpp
+  Base.cpp
+  BaseFactory.cpp
+  Bruiser.cpp
+  Building.cpp
+  BuildingFactories.cpp
+  Cannoneer.cpp
+  Field.cpp
+  FieldCell.cpp
+  Forest.cpp
+  GameMediator.cpp
+  Healer.cpp
+  Hospital.cpp
+  Laboratory.cpp
+  NeutralObject.cpp
+  PowerFountain.cpp
+  PowerFountainStrategy.cpp
+  project3.cpp
+  ResourceCost.cpp
+  ResourceStorage.cpp
+  Создание кода...
+  Компиляция...
+  Rock.cpp
+  Samurai.cpp
+  Soldier.cpp
+  Spy.cpp
+  Swamp.cpp
+  TerrainProxy.cpp
+  TrainingCamp.cpp
+  TrainingCampStrategy.cpp
+  Trap.cpp
+  TrapStrategy.cpp
+  TreasureChest.cpp
+  TreasureChestStrategy.cpp
+  Unit.cpp
+  UnitFactories.cpp
+  Warehouse.cpp
+  Worker.cpp
+  Создание кода...
+  project3.vcxproj -> C:\Users\User\source\project\project3\x64\Debug\project3.exe
